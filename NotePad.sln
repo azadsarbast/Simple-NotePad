@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NotePad", "NotePad.csproj", "{FB16BFDB-885A-47E2-88D9-17C703CFA4AB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FB16BFDB-885A-47E2-88D9-17C703CFA4AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FB16BFDB-885A-47E2-88D9-17C703CFA4AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FB16BFDB-885A-47E2-88D9-17C703CFA4AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FB16BFDB-885A-47E2-88D9-17C703CFA4AB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1BFCC281-99ED-407B-A35C-B02A61F73EF7}
+	EndGlobalSection
+EndGlobal

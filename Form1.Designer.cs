@@ -28,7 +28,6 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
             this.panel1 = new System.Windows.Forms.Panel();
             this.button13 = new System.Windows.Forms.Button();
             this.button12 = new System.Windows.Forms.Button();
@@ -44,16 +43,16 @@
             this.button2 = new System.Windows.Forms.Button();
             this.button1 = new System.Windows.Forms.Button();
             this.panel2 = new System.Windows.Forms.Panel();
-            this.bunifuSlider1 = new Bunifu.Framework.UI.BunifuSlider();
+            this.zoomTrackBar = new System.Windows.Forms.TrackBar();
             this.richTextBox1 = new System.Windows.Forms.RichTextBox();
             this.printDocument1 = new System.Drawing.Printing.PrintDocument();
             this.printPreviewDialog1 = new System.Windows.Forms.PrintPreviewDialog();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
             this.SuspendLayout();
-            // 
+            //
             // panel1
-            // 
+            //
             this.panel1.Controls.Add(this.button13);
             this.panel1.Controls.Add(this.button12);
             this.panel1.Controls.Add(this.button11);
@@ -76,7 +75,7 @@
             // button13
             // 
             this.button13.Anchor = System.Windows.Forms.AnchorStyles.Top;
-            this.button13.BackgroundImage = global::NotePad.Properties.Resources.Align_Right1;
+            this.button13.BackgroundImage = LoadToolbarImage("Align Right1.png");
             this.button13.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
             this.button13.FlatAppearance.BorderSize = 0;
             this.button13.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -90,7 +89,7 @@
             // button12
             // 
             this.button12.Anchor = System.Windows.Forms.AnchorStyles.Top;
-            this.button12.BackgroundImage = global::NotePad.Properties.Resources.Sheet_of_Paper;
+            this.button12.BackgroundImage = LoadToolbarImage("Sheet of Paper.png");
             this.button12.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
             this.button12.FlatAppearance.BorderSize = 0;
             this.button12.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -104,7 +103,7 @@
             // button11
             // 
             this.button11.Anchor = System.Windows.Forms.AnchorStyles.Top;
-            this.button11.BackgroundImage = global::NotePad.Properties.Resources.Sheet_of_Paper;
+            this.button11.BackgroundImage = LoadToolbarImage("Sheet of Paper.png");
             this.button11.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
             this.button11.FlatAppearance.BorderSize = 0;
             this.button11.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -118,7 +117,7 @@
             // button10
             // 
             this.button10.Anchor = System.Windows.Forms.AnchorStyles.Top;
-            this.button10.BackgroundImage = global::NotePad.Properties.Resources.Align_Left;
+            this.button10.BackgroundImage = LoadToolbarImage("Align Left.png");
             this.button10.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
             this.button10.FlatAppearance.BorderSize = 0;
             this.button10.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -132,7 +131,7 @@
             // button9
             // 
             this.button9.Anchor = System.Windows.Forms.AnchorStyles.Top;
-            this.button9.BackgroundImage = global::NotePad.Properties.Resources.Underline;
+            this.button9.BackgroundImage = LoadToolbarImage("Underline.png");
             this.button9.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
             this.button9.FlatAppearance.BorderSize = 0;
             this.button9.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -146,7 +145,7 @@
             // button8
             // 
             this.button8.Anchor = System.Windows.Forms.AnchorStyles.Top;
-            this.button8.BackgroundImage = global::NotePad.Properties.Resources.Bold;
+            this.button8.BackgroundImage = LoadToolbarImage("Bold.png");
             this.button8.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
             this.button8.FlatAppearance.BorderSize = 0;
             this.button8.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -160,7 +159,7 @@
             // button7
             // 
             this.button7.Anchor = System.Windows.Forms.AnchorStyles.Top;
-            this.button7.BackgroundImage = global::NotePad.Properties.Resources.Text;
+            this.button7.BackgroundImage = LoadToolbarImage("Text.png");
             this.button7.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
             this.button7.FlatAppearance.BorderSize = 0;
             this.button7.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -174,7 +173,7 @@
             // button6
             // 
             this.button6.Anchor = System.Windows.Forms.AnchorStyles.Top;
-            this.button6.BackgroundImage = global::NotePad.Properties.Resources.Print;
+            this.button6.BackgroundImage = LoadToolbarImage("Print.png");
             this.button6.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
             this.button6.FlatAppearance.BorderSize = 0;
             this.button6.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -188,7 +187,7 @@
             // button5
             // 
             this.button5.Anchor = System.Windows.Forms.AnchorStyles.Top;
-            this.button5.BackgroundImage = global::NotePad.Properties.Resources.Cut;
+            this.button5.BackgroundImage = LoadToolbarImage("Cut.png");
             this.button5.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
             this.button5.FlatAppearance.BorderSize = 0;
             this.button5.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -202,7 +201,7 @@
             // button4
             // 
             this.button4.Anchor = System.Windows.Forms.AnchorStyles.Top;
-            this.button4.BackgroundImage = global::NotePad.Properties.Resources.Paste;
+            this.button4.BackgroundImage = LoadToolbarImage("Paste.png");
             this.button4.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
             this.button4.FlatAppearance.BorderSize = 0;
             this.button4.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -216,7 +215,7 @@
             // button3
             // 
             this.button3.Anchor = System.Windows.Forms.AnchorStyles.Top;
-            this.button3.BackgroundImage = global::NotePad.Properties.Resources.Copy;
+            this.button3.BackgroundImage = LoadToolbarImage("Copy.png");
             this.button3.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
             this.button3.FlatAppearance.BorderSize = 0;
             this.button3.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -230,7 +229,7 @@
             // button2
             // 
             this.button2.Anchor = System.Windows.Forms.AnchorStyles.Top;
-            this.button2.BackgroundImage = global::NotePad.Properties.Resources.Desktop_Download;
+            this.button2.BackgroundImage = LoadToolbarImage("Desktop Download.png");
             this.button2.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
             this.button2.FlatAppearance.BorderSize = 0;
             this.button2.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -244,7 +243,7 @@
             // button1
             // 
             this.button1.Anchor = System.Windows.Forms.AnchorStyles.Top;
-            this.button1.BackgroundImage = global::NotePad.Properties.Resources.Save;
+            this.button1.BackgroundImage = LoadToolbarImage("Save.png");
             this.button1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
             this.button1.FlatAppearance.BorderSize = 0;
             this.button1.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -257,28 +256,25 @@
             // 
             // panel2
             // 
-            this.panel2.Controls.Add(this.bunifuSlider1);
+            this.panel2.Controls.Add(this.zoomTrackBar);
             this.panel2.Dock = System.Windows.Forms.DockStyle.Bottom;
             this.panel2.Location = new System.Drawing.Point(0, 604);
             this.panel2.Name = "panel2";
             this.panel2.Size = new System.Drawing.Size(1816, 100);
             this.panel2.TabIndex = 1;
             // 
-            // bunifuSlider1
-            // 
-            this.bunifuSlider1.BackColor = System.Drawing.Color.Transparent;
-            this.bunifuSlider1.BackgroudColor = System.Drawing.Color.DarkGray;
-            this.bunifuSlider1.BorderRadius = 0;
-            this.bunifuSlider1.Dock = System.Windows.Forms.DockStyle.Top;
-            this.bunifuSlider1.IndicatorColor = System.Drawing.Color.SeaGreen;
-            this.bunifuSlider1.Location = new System.Drawing.Point(0, 0);
-            this.bunifuSlider1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
-            this.bunifuSlider1.MaximumValue = 100;
-            this.bunifuSlider1.Name = "bunifuSlider1";
-            this.bunifuSlider1.Size = new System.Drawing.Size(1816, 39);
-            this.bunifuSlider1.TabIndex = 3;
-            this.bunifuSlider1.Value = 0;
-            this.bunifuSlider1.ValueChanged += new System.EventHandler(this.bunifuSlider1_ValueChanged);
+            // zoomTrackBar
+            //
+            this.zoomTrackBar.Dock = System.Windows.Forms.DockStyle.Top;
+            this.zoomTrackBar.Location = new System.Drawing.Point(0, 0);
+            this.zoomTrackBar.Maximum = 500;
+            this.zoomTrackBar.Minimum = 1;
+            this.zoomTrackBar.Name = "zoomTrackBar";
+            this.zoomTrackBar.Size = new System.Drawing.Size(1816, 56);
+            this.zoomTrackBar.TabIndex = 3;
+            this.zoomTrackBar.TickFrequency = 50;
+            this.zoomTrackBar.Value = 100;
+            this.zoomTrackBar.ValueChanged += new System.EventHandler(this.zoomTrackBar_ValueChanged);
             // 
             // richTextBox1
             // 
@@ -301,7 +297,6 @@
             this.printPreviewDialog1.ClientSize = new System.Drawing.Size(400, 300);
             this.printPreviewDialog1.Document = this.printDocument1;
             this.printPreviewDialog1.Enabled = true;
-            this.printPreviewDialog1.Icon = ((System.Drawing.Icon)(resources.GetObject("printPreviewDialog1.Icon")));
             this.printPreviewDialog1.Name = "printPreviewDialog1";
             this.printPreviewDialog1.Visible = false;
             this.printPreviewDialog1.Load += new System.EventHandler(this.printPreviewDialog1_Load);
@@ -343,7 +338,7 @@
         private System.Windows.Forms.Button button9;
         private System.Windows.Forms.Button button8;
         private System.Windows.Forms.Button button7;
-        private Bunifu.Framework.UI.BunifuSlider bunifuSlider1;
+        private System.Windows.Forms.TrackBar zoomTrackBar;
         private System.Drawing.Printing.PrintDocument printDocument1;
         private System.Windows.Forms.PrintPreviewDialog printPreviewDialog1;
     }

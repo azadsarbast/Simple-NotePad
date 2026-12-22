@@ -18,6 +18,12 @@ namespace NotePad
             InitializeComponent();
         }
 
+        private static Image LoadToolbarImage(string fileName)
+        {
+            string imagePath = Path.Combine(AppContext.BaseDirectory, "Resources", fileName);
+            return Image.FromFile(imagePath);
+        }
+
         private void button2_Click(object sender, EventArgs e)
         {
             var di = new OpenFileDialog();
@@ -147,16 +153,9 @@ namespace NotePad
 
         }
 
-        private void bunifuSlider1_ValueChanged(object sender, EventArgs e)
+        private void zoomTrackBar_ValueChanged(object sender, EventArgs e)
         {
-            try
-            {
-                richTextBox1.ZoomFactor = bunifuSlider1.Value;
-            }
-            catch
-            {
-
-            }
+            richTextBox1.ZoomFactor = zoomTrackBar.Value / 100f;
         }
     }
 }

@@ -1,7 +1,26 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
 .vs/
-bin/
-obj/
 *.user
 *.suo
-*.pfx
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+*.sln.iml
+
+# NuGet packages and local package caches
 packages/
+*.nupkg
+
+# Local signing keys
+*.pfx
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini
